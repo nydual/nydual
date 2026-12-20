@@ -1,0 +1,44 @@
+name: Refresh research profile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 10 * * *'
+  push:
+    branches:
+      - main
+      - cozy-research-profile
+    paths:
+      - 'scripts/build_profile.py'
+      - '.github/workflows/refresh-profile.yml'
+
+# Only the public profile repository is modified.
+permissions:
+  contents: write
+
+concurrency:
+  group: research-profile-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Generate SVG illustrations from public GitHub activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/build_profile.py
+      - name: Publish refreshed illustrations
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/observatory/*.svg
+          if git diff --cached --quiet; then
+            echo "No activity changes; nothing to publish."
+            exit 0
+          fi
+          git commit -m "Refresh public research profile illustrations"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
