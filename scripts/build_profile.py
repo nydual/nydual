@@ -97,25 +97,6 @@ def public_repos():
             break
     return repos
 
-def public_activity():
-    raw = call(f"{API}/users/{USER}/events/public?per_page=100")
-    labels = {"PushEvent": "Pushed changes", "PullRequestEvent": "Pull request", "IssuesEvent": "Issue activity",
-              "CreateEvent": "Created repository", "ReleaseEvent": "Published release"}
-    rows, seen = [], set()
-    for event in raw:
-        repo = event["repo"]["name"]
-        kind = event["type"]
-        if repo == f"{USER}/{USER}" or kind not in labels or (kind == "CreateEvent" and event.get("payload", {}).get("ref_type") != "repository"):
-            continue
-        key = (repo, kind)
-        if key in seen:
-            continue
-        seen.add(key)
-        rows.append((labels[kind], repo.split("/")[-1], event["created_at"][:10]))
-        if len(rows) == 4:
-            break
-    return rows
-
 def svg(w, h, title, description, parts, style=""):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc">'
             f'<title id="title">{esc(title)}</title><desc id="desc">{esc(description)}</desc>'
@@ -234,14 +215,14 @@ def city(days):
 def shorten(s,n):
     return s if len(s)<=n else s[:n-1]+"…"
 
-def journal(repos,activity,preview):
+def journal(repos,preview):
     p=[rect(0,0,960,282,"url(#card)",16,stroke="#3b514a",stroke_width=1),
        txt(24,36,"Research signals",21,INK,650),
        txt(936,36,"PUBLIC GITHUB",11,MOSS,650,"end",cls="mono"),
        rect(20,53,437,208,"#17282f",12,stroke="#374b48",stroke_width=1),
        rect(469,53,471,208,"#17282f",12,stroke="#374b48",stroke_width=1),
        txt(36,80,"Languages across active public repos",14,INK,600),
-       txt(485,80,"Recent public activity",14,INK,600)]
+       txt(485,80,"Recently updated projects",14,INK,600)]
     counts=Counter(r["language"] for r in repos if r.get("language"))
     total=sum(counts.values())
     if not counts:
@@ -251,14 +232,16 @@ def journal(repos,activity,preview):
         p += [txt(36,y,name,12,INK),txt(438,y,f"{n}/{total}",12,MUTED,400,"end",cls="mono"),
               rect(36,y+8,402,7,"#2c4044",3),rect(36,y+8,402*n/total,7,[MOSS,TEAL,AMBER,LAV][i],3)]
     p.append(txt(36,245,"Primary language, by repository count",11,MUTED))
-    if not activity:
-        p.append(txt(485,128,"Awaiting refresh" if preview else "No recent project events available",14,MUTED))
-    for i,(kind,name,d) in enumerate(activity):
+    recent=sorted((r for r in repos if r.get("pushed_at")),key=lambda r:r["pushed_at"],reverse=True)[:4]
+    if not recent:
+        p.append(txt(485,128,"Awaiting refresh" if preview else "No public project updates available",14,MUTED))
+    for i,repo in enumerate(recent):
         y=110+i*35
-        p += [circle(490,y-5,3,[AMBER,MOSS,TEAL,LAV][i]),txt(502,y,shorten(name,29),13,INK,600),
-              txt(922,y,d,10,MUTED,400,"end",cls="mono"),txt(502,y+13,kind,10,MUTED)]
-    p.append(txt(922,245,"Excludes profile automation",11,MUTED,400,"end"))
-    return svg(960,282,"Research signals","Primary languages of public projects and recent public GitHub activity; profile commits excluded.",p)
+        p += [circle(490,y-5,3,[AMBER,MOSS,TEAL,LAV][i]),txt(502,y,shorten(repo["name"],29),13,INK,600),
+              txt(922,y,repo["pushed_at"][:10],10,MUTED,400,"end",cls="mono"),
+              txt(502,y+13,repo.get("language") or "Public repository",10,MUTED)]
+    p.append(txt(922,245,"Last repository push · UTC",11,MUTED,400,"end"))
+    return svg(960,282,"Research signals","Primary languages and most recently pushed public projects; profile automation excluded.",p)
 
 def project(key,title,description,stack,kind,repo):
     p=[rect(0,0,460,178,"url(#card)",13,stroke="#465c53",stroke_width=1),
@@ -287,12 +270,12 @@ def main():
     args=parser.parse_args()
     OUT.mkdir(parents=True,exist_ok=True)
     if args.preview:
-        days,repos,activity=[],[],[]
+        days,repos=[],[]
     else:
         # Any unexpected API error aborts before overwriting the last known-good SVGs.
-        days=calendar(); repos=public_repos(); activity=public_activity()
+        days=calendar(); repos=public_repos()
         print(f"Calendar: {len(days)} days, {sum(n for _,n,_ in days)} contributions.")
-    files={"village.svg":city(days),"signals.svg":journal(repos,activity,args.preview)}
+    files={"village.svg":city(days),"signals.svg":journal(repos,args.preview)}
     for detail in PROJECTS:
         files[detail[0]+".svg"]=project(*detail)
     for name,content in files.items():
