@@ -76,4 +76,4 @@ Data Scientist · MSc Data Science & Analytics
 <a href="https://github.com/nydual/RAG-Financial-Analyst"><img width="49%" src="https://raw.githubusercontent.com/nydual/nydual/profile-assets/assets/observatory/finsight.svg" alt="FinSight — Financial report Q&A using RAG, LLM evaluation and Python." /></a>
 <a href="https://github.com/nydual/Canadian-Cost-of-Living"><img width="49%" src="https://raw.githubusercontent.com/nydual/nydual/profile-assets/assets/observatory/canada.svg" alt="Cost of living — rent, CPI and inflation in Canada." /></a>
 <a href="https://github.com/nydual/Sentiment-Analysis-Dashboard"><img width="49%" src="https://raw.githubusercontent.com/nydual/nydual/profile-assets/assets/observatory/sentiment.svg" alt="Sentiment analysis — AI-powered text analytics dashboard." /></a>
-
+<a href="https://www.kaggle.com/code/nyadual/bank-marketing-analytics"><img width="49%" src="https://raw.githubusercontent.com/nydual/nydual/main/assets/observatory/bank-marketing.svg" alt="Bank marketing — From prediction to decision. Random Forest validation ROC-AUC 0.7385; targeted test-set conversion rate 25.43%. View the Kaggle notebook." /></a>
