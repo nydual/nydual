@@ -4,13 +4,11 @@
 
 Data Scientist · MSc Data Science & Analytics
 
-**Research interests**
+**Currently exploring**
 
 - Applied machine learning & decision science
 - Generative AI, AI agents & LLM evaluation
-- Statistical modelling & financial risk
-
-[**Kaggle**](https://www.kaggle.com/nyadual) · [**Repositories**](https://github.com/nydual?tab=repositories)
+- Financial analytics & risk modelling
 
 <br clear="both" />
 
@@ -26,8 +24,8 @@ Data Scientist · MSc Data Science & Analytics
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="20" height="20" alt="" />&nbsp;Python&ensp;·&ensp;
+    SQL&ensp;·&ensp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" width="20" height="20" alt="" />&nbsp;R&ensp;·&ensp;
-  SQL&ensp;·&ensp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="20" height="20" alt="" />&nbsp;C&ensp;·&ensp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="20" height="20" alt="" />&nbsp;Java&ensp;·&ensp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="20" height="20" alt="" />&nbsp;JavaScript&ensp;·&ensp;
@@ -43,7 +41,6 @@ Data Scientist · MSc Data Science & Analytics
   <img src="https://cdn.simpleicons.org/scipy/8CAAE6" width="20" height="20" alt="" />&nbsp;SciPy&ensp;·&ensp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="20" height="20" alt="" />&nbsp;Matplotlib&ensp;·&ensp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/plotly/plotly-original.svg" width="20" height="20" alt="" />&nbsp;Plotly&ensp;·&ensp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="20" height="20" alt="" />&nbsp;Jupyter&ensp;·&ensp;
   <img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/langchain.svg" width="20" height="20" alt="" />&nbsp;LangChain&ensp;·&ensp;
   <img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/streamlit.svg" width="20" height="20" alt="" />&nbsp;Streamlit
 </p>
@@ -80,4 +77,4 @@ Data Scientist · MSc Data Science & Analytics
 <a href="https://github.com/nydual/Canadian-Cost-of-Living"><img width="49%" src="assets/observatory/canada.svg" alt="Cost of living — rent, CPI and inflation in Canada." /></a>
 <a href="https://github.com/nydual/Sentiment-Analysis-Dashboard"><img width="49%" src="assets/observatory/sentiment.svg" alt="Sentiment analysis — AI-powered text analytics dashboard." /></a>
 
-<sub>Built with Python and GitHub Actions. Inspired by <a href="https://github.com/adityavdn/galactic-profile">galactic-profile</a>; original illustration and layout.</sub>
+<sub>Built with Python and GitHub Actions by <a href="https://github.com/nydual">Nyadual</a></sub>
