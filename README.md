@@ -4,13 +4,11 @@
 
 Data Scientist · MSc Data Science & Analytics
 
-I enjoy exploring machine learning, artificial intelligence, statistical modelling and financial risk.
-
-**Currently exploring**
+**Research interests**
 
 - Applied machine learning & decision science
 - Generative AI, AI agents & LLM evaluation
-- Financial analytics & risk modelling
+- Statistical modelling & financial risk
 
 [**Kaggle**](https://www.kaggle.com/nyadual) · [**Repositories**](https://github.com/nydual?tab=repositories)
 
