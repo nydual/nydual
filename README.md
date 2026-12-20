@@ -20,40 +20,60 @@ I enjoy exploring machine learning, artificial intelligence, statistical modelli
   <img src="assets/observatory/village.svg" width="100%" alt="Contribution village: each active day is represented by a cottage, sized by the number of contributions." />
 </a>
 
-<img src="assets/observatory/signals.svg" width="100%" alt="Research signals: primary programming languages across public projects and recent public GitHub activity." />
+<img src="assets/observatory/signals.svg" width="100%" alt="Research signals: primary programming languages and latest project updates across public repositories." />
 
 ### Languages & tools
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="36" title="Python" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" height="36" title="R" alt="R" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" height="36" title="C" alt="C" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="36" title="Java" alt="Java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="36" title="JavaScript" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="36" title="HTML5" alt="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="36" title="NumPy" alt="NumPy" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="36" title="pandas" alt="pandas" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" height="36" title="scikit-learn" alt="scikit-learn" />
-  <img src="https://cdn.simpleicons.org/scipy/8CAAE6" height="36" title="SciPy" alt="SciPy" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" height="36" title="Matplotlib" alt="Matplotlib" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/plotly/plotly-original.svg" height="36" title="Plotly" alt="Plotly" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" height="36" title="Jupyter" alt="Jupyter" />
-</p>
+**Programming**
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="36" title="MySQL" alt="MySQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="36" title="PostgreSQL" alt="PostgreSQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="36" title="Microsoft SQL Server" alt="Microsoft SQL Server" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" height="36" title="SQLite" alt="SQLite" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" height="36" title="MongoDB" alt="MongoDB" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" height="36" title="Oracle Database" alt="Oracle Database" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" height="36" title="Firebase" alt="Firebase" />
-  <img src="https://skillicons.dev/icons?i=aws&theme=dark" height="36" title="AWS" alt="AWS" />
-  <img src="https://cdn.simpleicons.org/databricks/FF3621" height="36" title="Databricks" alt="Databricks" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg" height="36" title="Azure DevOps" alt="Azure DevOps" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="36" title="Git" alt="Git" />
-  <img src="https://cdn.simpleicons.org/github/8B949E" height="36" title="GitHub" alt="GitHub" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="36" title="VS Code" alt="VS Code" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="20" height="20" alt="" />&nbsp;Python&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" width="20" height="20" alt="" />&nbsp;R&ensp;·&ensp;
+  SQL&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="20" height="20" alt="" />&nbsp;C&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="20" height="20" alt="" />&nbsp;Java&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="20" height="20" alt="" />&nbsp;JavaScript&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="20" height="20" alt="" />&nbsp;HTML5
+</p>
+
+**Data science & AI**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="20" height="20" alt="" />&nbsp;NumPy&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="20" height="20" alt="" />&nbsp;pandas&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="20" height="20" alt="" />&nbsp;scikit-learn&ensp;·&ensp;
+  <img src="https://cdn.simpleicons.org/scipy/8CAAE6" width="20" height="20" alt="" />&nbsp;SciPy&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="20" height="20" alt="" />&nbsp;Matplotlib&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/plotly/plotly-original.svg" width="20" height="20" alt="" />&nbsp;Plotly&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="20" height="20" alt="" />&nbsp;Jupyter&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/langchain.svg" width="20" height="20" alt="" />&nbsp;LangChain&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/streamlit.svg" width="20" height="20" alt="" />&nbsp;Streamlit
+</p>
+
+**Databases**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="20" height="20" alt="" />&nbsp;MySQL&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="20" height="20" alt="" />&nbsp;PostgreSQL&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="20" height="20" alt="" />&nbsp;SQL&nbsp;Server&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="20" height="20" alt="" />&nbsp;SQLite&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="20" height="20" alt="" />&nbsp;MongoDB&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="20" height="20" alt="" />&nbsp;Oracle&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="20" height="20" alt="" />&nbsp;Firebase
+</p>
+
+**Cloud, engineering & analytics**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws&amp;theme=dark" width="20" height="20" alt="" />&nbsp;AWS&ensp;·&ensp;
+  <img src="https://cdn.simpleicons.org/databricks/FF3621" width="20" height="20" alt="" />&nbsp;Databricks&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg" width="20" height="20" alt="" />&nbsp;Azure&nbsp;DevOps&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="20" height="20" alt="" />&nbsp;Git&ensp;·&ensp;
+  <img src="https://cdn.simpleicons.org/github/8B949E" width="20" height="20" alt="" />&nbsp;GitHub&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg" width="20" height="20" alt="" />&nbsp;Apache&nbsp;Kafka&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/microsoft-power-bi.svg" width="20" height="20" alt="" />&nbsp;Power&nbsp;BI&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/tableau.svg" width="20" height="20" alt="" />&nbsp;Tableau&ensp;·&ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="20" height="20" alt="" />&nbsp;VS&nbsp;Code
 </p>
 
 ### Selected projects
