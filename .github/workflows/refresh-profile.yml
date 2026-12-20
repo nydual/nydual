@@ -1,0 +1,53 @@
+name: Refresh research profile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 10 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/build_profile.py'
+      - 'scripts/profile_fonts.json'
+      - '.github/workflows/refresh-profile.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+        with:
+          path: source
+          persist-credentials: false
+      - name: Check out artwork branch
+        uses: actions/checkout@v4
+        with:
+          ref: profile-assets
+          path: output
+      - name: Generate illustrations
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 source/scripts/build_profile.py
+      - name: Publish illustrations
+        shell: bash
+        run: |
+          mkdir -p output/assets/observatory
+          cp source/assets/observatory/*.svg output/assets/observatory/
+          git -C output config user.name "github-actions[bot]"
+          git -C output config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C output add assets/observatory/
+          if git -C output diff --cached --quiet; then
+            echo "No artwork changes."
+            exit 0
+          fi
+          git -C output commit -m "Refresh profile artwork"
+          git -C output push origin HEAD:profile-assets
