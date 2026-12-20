@@ -25,6 +25,17 @@ BG, INK, MUTED, MOSS, AMBER, TEAL, LAV = (
 )
 LEVEL = ["#243b3e", "#4d7162", "#71957a", "#abc18a", "#efd08a"]
 TOKEN = os.getenv("GH_TOKEN") or os.getenv("GITHUB_TOKEN")
+# Renamed, licensed Latin WOFF subsets keep the artwork's typography portable.
+FONT_DATA = json.loads(Path(__file__).with_name("profile_fonts.json").read_text(encoding="utf-8"))
+def embedded_font(key, family, weight):
+    return (f"@font-face{{font-family:'{family}';font-style:normal;font-weight:{weight};"
+            f"src:url(data:font/woff;base64,{FONT_DATA[key]}) format('woff');font-display:swap;}}")
+FONT_CSS = "".join([
+    embedded_font("display", "Journal Display", 700),
+    embedded_font("regular", "Journal Sans", 400),
+    embedded_font("bold", "Journal Sans", 700),
+    embedded_font("mono", "Journal Mono", 400),
+])
 PROJECTS = [
     ("finsight", "FinSight", "Financial report Q&A", "RAG · LLM evaluation · Python", "rag", "RAG-Financial-Analyst"),
     ("canada", "Cost of living", "Rent, CPI & inflation in Canada", "Statistics · EDA · Streamlit", "chart", "Canadian-Cost-of-Living"),
@@ -104,8 +115,10 @@ def svg(w, h, title, description, parts, style=""):
             '<stop offset=".58" stop-color="#3b5755"/><stop offset="1" stop-color="#152b2e"/></linearGradient>'
             '<radialGradient id="moon"><stop stop-color="#f3dca5" stop-opacity=".25"/><stop offset="1" stop-color="#f3dca5" stop-opacity="0"/></radialGradient>'
             '<linearGradient id="card" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#1c3439"/><stop offset="1" stop-color="#111f28"/></linearGradient>'
-            '</defs><style>text{font-family:system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif}'
-            '.mono{font-family:ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums}'
+            '</defs><style>'+FONT_CSS+
+            "text{font-family:'Journal Sans','IBM Plex Sans',system-ui,sans-serif}"
+            ".display{font-family:'Journal Display',Fraunces,Georgia,serif;font-weight:700;letter-spacing:.1px}"
+            ".mono{font-family:'Journal Mono','IBM Plex Mono',ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums}"
             '@keyframes shimmer{0%,100%{opacity:.65}50%{opacity:1}}'
             '.glow{animation:shimmer 4s ease-in-out infinite}'
             '@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(6px,-3px)}}'
@@ -149,7 +162,7 @@ def city(days):
         '<path d="M12 284 Q113 236 229 260 T410 251 T600 271 T772 244 Q854 228 948 264 V390 H12Z" fill="#25433e"/>',
         '<path d="M12 343 Q166 311 294 345 T537 340 Q737 316 948 349 V390 H12Z" fill="#182f32"/>',
         '<path d="M36 365 Q241 339 460 363 T924 360" stroke="#6e9d99" stroke-width="2" fill="none" opacity=".45"/>',
-        txt(32,50,"Contribution village",27,INK,650),
+        txt(32,50,"Contribution village",31,INK,700,cls="display"),
         txt(34,72,"A year of building, one little home at a time.",13,"#e4e5ce"),
     ]
     # Calendar: one cell per actual date; one cottage per active day. 
@@ -205,7 +218,7 @@ def city(days):
         stats=[("—",a) for a in ["Contributions","Active days","Peak day","Longest streak"]];date_range="Calendar pending";desc="Calendar pending; no activity numbers available."
     for i,(value,label) in enumerate(stats):
         x=32+i*158
-        p += [txt(x,433,value,26,[MOSS,AMBER,TEAL,LAV][i],650,cls="mono"),txt(x,455,label,12,MUTED)]
+        p += [txt(x,433,value,28,[MOSS,AMBER,TEAL,LAV][i],400,cls="mono"),txt(x,455,label,12,MUTED)]
     p.append(txt(930,420,date_range,12,MUTED,400,"end"))
     for i,color in enumerate(LEVEL):
         p.append(rect(780+i*30,435,23,13,color,3))
@@ -217,7 +230,7 @@ def shorten(s,n):
 
 def journal(repos,preview):
     p=[rect(0,0,960,282,"url(#card)",16,stroke="#3b514a",stroke_width=1),
-       txt(24,36,"Research signals",21,INK,650),
+       txt(24,36,"Research signals",25,INK,700,cls="display"),
        txt(936,36,"PUBLIC GITHUB",11,MOSS,650,"end",cls="mono"),
        rect(20,53,437,208,"#17282f",12,stroke="#374b48",stroke_width=1),
        rect(469,53,471,208,"#17282f",12,stroke="#374b48",stroke_width=1),
@@ -246,7 +259,7 @@ def journal(repos,preview):
 def project(key,title,description,stack,kind,repo):
     p=[rect(0,0,460,178,"url(#card)",13,stroke="#465c53",stroke_width=1),
        rect(14,14,86,86,"#263e40",10),
-       circle(57,57,30,"#344e49"),txt(116,35,title,22,INK,650),
+       circle(57,57,30,"#344e49"),txt(116,35,title,25,INK,700,cls="display"),
        txt(116,58,description,14,MUTED),txt(116,81,stack,11,MOSS,500),
        '<path d="M14 115H446" stroke="#465a50" stroke-width="1"/>',
        txt(18,147,"View repository",13,AMBER,600),
